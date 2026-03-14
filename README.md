@@ -42,6 +42,8 @@ A curated collection of exercises to help prepare for the Certified Kubernetes S
 
 1. [Mumshad's KodeKloud "Certified Kubernetes Security Specialist" course](https://kodekloud.com/p/certified-kubernetes-security-specialist-cks)
 1. [Killer.sh CKS practice exam](https://killer.sh/cks)
+1. [KillerCoda CKS exam scenarios](https://killercoda.com/killer-shell-cks)
+1. [RX-M CKS Self-Study Course](https://rx-m.com/cks-self-study-course/)
 
 #### Other useful CKS repos
 
